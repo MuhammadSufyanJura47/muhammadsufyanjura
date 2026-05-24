@@ -1,0 +1,22 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#F7FCFF"/>
+  <path d="M0 0H1200V630H0V0Z" fill="url(#paint0_linear)"/>
+  <path d="M84 455C206 329 320 278 462 320C646 374 763 260 915 166C1019 102 1107 95 1200 118V630H0V548C25 522 52 489 84 455Z" fill="#DFF9FF" fill-opacity="0.8"/>
+  <rect x="84" y="84" width="1032" height="462" rx="28" fill="white" fill-opacity="0.72" stroke="#BAE6FD" stroke-width="2"/>
+  <rect x="132" y="132" width="92" height="92" rx="18" fill="url(#paint1_linear)"/>
+  <text x="158" y="190" fill="white" font-family="Arial, sans-serif" font-size="32" font-weight="800">MS</text>
+  <text x="132" y="294" fill="#0F2544" font-family="Arial, sans-serif" font-size="64" font-weight="800">Muhammad Sufyan Jura</text>
+  <text x="132" y="362" fill="#0369A1" font-family="Arial, sans-serif" font-size="36" font-weight="700">Front-End Developer / Full-Stack Web Developer</text>
+  <text x="132" y="430" fill="#52647C" font-family="Arial, sans-serif" font-size="26" font-weight="500">React, Next.js, Laravel, PHP, MySQL, Bootstrap, JavaScript</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="139" y1="0" x2="1063" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.48" stop-color="#EAF8FF"/>
+      <stop offset="1" stop-color="#DFFCFF"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear" x1="145" y1="132" x2="218" y2="224" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+</svg>
